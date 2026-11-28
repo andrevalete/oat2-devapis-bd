@@ -1,0 +1,20 @@
+{
+  "name": "clinica-api",
+  "version": "1.0.0",
+  "description": "API e front-end para controle de consultas médicas (Express + MongoDB)",
+  "main": "src/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node iniciar.js",
+    "dev": "node --watch iniciar.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}
