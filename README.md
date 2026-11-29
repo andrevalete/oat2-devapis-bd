@@ -167,10 +167,8 @@ clinica-api/
 
 ## 8. Texto para a entrega
 
-Troque `SEU-PROJETO` pelo endereço gerado pela Vercel.
-
 > **Sistema de Controle de Consultas Médicas**
-> Front-end: https://SEU-PROJETO.vercel.app
-> API: https://SEU-PROJETO.vercel.app/api
-> Documentação (métodos e exemplos de parâmetros): https://SEU-PROJETO.vercel.app/docs.html
-> Código-fonte: (link do repositório no GitHub)
+> Front-end: https://oat2-devapis-bd.vercel.app
+> API: https://oat2-devapis-bd.vercel.app/api
+> Documentação (métodos e exemplos de parâmetros): https://oat2-devapis-bd.vercel.app/docs.html
+> Código-fonte: https://github.com/andrevalete/oat2-devapis-bd
